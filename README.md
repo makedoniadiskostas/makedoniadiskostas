@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**makedoniadiskostas/makedoniadiskostas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m Kostas, a full stack web developer based in Thessaloniki, Greece.
 
-Here are some ideas to get you started:
+I’m a web developer who loves designing websites with cool visuals and slick functionality.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into interactive, well-crafted experiences on the web.
+
+I especially love working with PHP and often write code just for fun—whether it’s small exercises or more interesting, hands-on projects.
+
+I’ve built a bunch of PHP projects and several websites, which you can find in my repositories.
+
+You can also check out my personal portfolio and my LinkedIn profile to learn more about my work and background.
+
+Fun Facts:
+
+I love experimenting with new design ideas
+
+I enjoy writing code purely for fun
+
+I’m always working on side projects and improvements
+
+
