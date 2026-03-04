@@ -6,7 +6,7 @@ I’m a web developer who loves designing websites with cool visuals and slick f
 
 I enjoy turning ideas into interactive, well-crafted experiences on the web.
 
-I especially love working with PHP and often write code just for fun—whether it’s small exercises or more interesting, hands-on projects.
+I especially love working with PHP, Laravel and often write code just for fun—whether it’s small exercises or more interesting, hands-on projects.
 
 I’ve built a bunch of PHP projects and several websites, which you can find in my repositories.
 
